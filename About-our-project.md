@@ -1,3 +1,5 @@
-### We present you the Dog Barbershop!
+### We present you the _Dog Barbershop Information System_!
 
-People dress up their dogs and they want them to be beautiful. Your task is to create an information system supporting the dog barbershop. For one, the application should keep record of customers (their name, surname, address, and phone). The customers can bring as many pets as they want. The system should keep track of dog’s name, breed, age and other needed attributes. The barbershop employees are also kept in the system. The employees have the same attributes as the customers with the addition of their salary. The dogs can enjoy different services and the services must be treated as such. The system should keep track of the performed service, its length and price.
+People dress up their dogs and they want them to be beautiful. We have created an **information system** supporting the dog barbershop. 
+
+Application keeps records of **customers** and **employees** of the company. The customers can register as many pets as they want in the system. The system stores the dogs' basic information. The customer can further manage (add or remove) his dogs in the system. The dogs can enjoy different services that are also stored and managed in the system. The system also keeps track of the performed service, its length and price.
