@@ -4,7 +4,8 @@
 
 <img src="https://github.com/drichtarik/Dog-barbershop/blob/master/docs/diagrams/use-case_diagram.png" alt="Use case diagram of system" width="600">
 
-* Delete existing customer account: 
+* **Register new customer account**: Customers can register a new account in the system. Also employees can register new account for their customers
+* **Delete existing customer account**: Customers or employees can delete existing customer's account in the system
 
 #### Class diagram
 
