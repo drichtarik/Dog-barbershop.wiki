@@ -7,7 +7,7 @@ Welcome to the **Wiki pages** of Dog Barbershop information system!
 
 ### Building the app
 
-If you want to try and run the application on your machine, simply checkout the repository or [download the pre-release version](https://github.com/drichtarik/Dog-barbershop/releases/tag/milestone-1) as a ZIP file.
+If you want to try and run the application on your machine, simply checkout the repository or [download the release version](https://github.com/drichtarik/Dog-barbershop/releases) as a ZIP file.
 
 In order to successfully build the app, you need to have these dependencies installed on your system:
 
